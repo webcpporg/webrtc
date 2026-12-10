@@ -152,7 +152,9 @@ inline void count_arrivals() {
 
 /** The messages count_arrivals counted so far. */
 inline int arrivals() {
+    // clang-format off
     return EM_ASM_INT({ return globalThis.webcppArrivals | 0; });
+    // clang-format on
 }
 
 /**
