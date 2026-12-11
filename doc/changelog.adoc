@@ -29,4 +29,5 @@ exceptions on and off.
 * Added errors as values, in the category `webcpp.webrtc` and Asio's codes,
 and `+[[nodiscard]]+` on every function that returns a `boost::system::result`.
 * Added the library's page, with its examples, guarantees and differences.
+* Fixed a native crash on destroying a connection with messages still queued.
 // end::unreleased[]

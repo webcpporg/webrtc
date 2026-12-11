@@ -20,7 +20,8 @@ files: the superproject pins it at commit `6b1e2e6`, with its nested sources at
 the commits `tools/libdatachannel/pin.json` lists, and builds it from them
 (<<webrtc-building>>), with the corrections of `tools/libdatachannel/patches`
 applied to the build's copy: two races of 0.24.6 that failed a connection
-whose DTLS or SCTP transport started while the answer was being applied, and
+whose DTLS or SCTP transport started while the answer was being applied, a
+third that crashed a connection destroyed with messages still queued, and
 two defects, of its SCTP cleanup and of the usrsctp it pins, that hung a
 process making a second <<webrtc-runtime,runtime>> once the first was gone.
 Nothing of it appears in a public header: a program never names
