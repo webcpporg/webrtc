@@ -1,7 +1,7 @@
 # webrtc
 
 webrtc is a header-only library of WebRTC peer connections and data channels
-for C++20, one of the libraries of [webcpp](https://github.com/webcpporg/webcpp).
+for C++23, one of the libraries of [webcpp](https://github.com/webcpporg/webcpp).
 
 Its types and operations carry the names and the shapes of the W3C's WebRTC
 API, `RTCPeerConnection` and `RTCDataChannel`, written in Asio's model: every
