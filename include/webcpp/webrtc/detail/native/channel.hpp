@@ -304,7 +304,7 @@ public:
         if (text) {
             // The C API takes a text as a zero-terminated string, which cannot hold a zero.
             const std::string_view view(data, size);
-            if (view.find('\0') != std::string_view::npos) {
+            if (view.contains('\0')) {
                 return {webcpp::asio::error::operation_not_supported};
             }
             const string_type terminated(view, typename string_type::allocator_type(allocator_));

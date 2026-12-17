@@ -376,7 +376,7 @@ private:
     template <class F>
     static void post_event(void* pointer, F f) {
         const auto& box = *static_cast<const inbox*>(pointer);
-        webcpp::asio::post(box.executor, [self = box.self, f = std::move(f)]() mutable {
+        webcpp::asio::post(box.executor, [self = box.self, f = std::move(f)] mutable {
             if (const auto state = self.lock()) {
                 f(*state);
             }

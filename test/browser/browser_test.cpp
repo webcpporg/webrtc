@@ -113,7 +113,7 @@ public:
         BOOST_TEST(cb_.value().ready_state() == webrtc::data_channel_state::closed);
         const auto local = p_.a->local_description();
         BOOST_TEST(local && local->type == webrtc::sdp_type::offer);
-        BOOST_TEST(local && local->sdp.find("a=candidate") != std::string::npos);
+        BOOST_TEST(local && local->sdp.contains("a=candidate"));
         BOOST_TEST(p_.a->has_remote_description());
         BOOST_TEST(p_.b->has_remote_description());
     }
@@ -217,7 +217,7 @@ void a_candidate_carries_its_line_and_fragment() {
     BOOST_TEST(!first->username_fragment.empty());
     const auto local = pc.local_description();
     webcpp::test::require(BOOST_TEST(local.has_value()));
-    BOOST_TEST(local->sdp.find("a=ice-ufrag:" + first->username_fragment) != std::string::npos);
+    BOOST_TEST(local->sdp.contains("a=ice-ufrag:" + first->username_fragment));
 }
 
 // Messages are kept from the channel's creation: three sent, which the page's own listener counts

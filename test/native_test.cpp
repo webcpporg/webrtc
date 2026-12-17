@@ -85,7 +85,7 @@ public:
         BOOST_TEST(cb_ && cb_->ready_state() == webrtc::data_channel_state::closed);
         const auto local = p_.a->local_description();
         BOOST_TEST(local && local->type == webrtc::sdp_type::offer);
-        BOOST_TEST(local && local->sdp.find("a=candidate") != std::string::npos);
+        BOOST_TEST(local && local->sdp.contains("a=candidate"));
         BOOST_TEST(p_.a->has_remote_description());
     }
 
