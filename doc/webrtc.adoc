@@ -12,7 +12,7 @@
 :example-caption!:
 :attribute-missing: warn
 
-webrtc is a header-only {cpp}20 library of peer connections and data
+webrtc is a header-only {cpp}23 library of peer connections and data
 channels, one of the libraries of
 https://github.com/webcpporg/webcpp[webcpp]. Its types and operations carry
 the names and the shapes of the W3C's WebRTC API, `RTCPeerConnection` and
