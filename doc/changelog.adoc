@@ -16,6 +16,12 @@ every version are on webcpp's index page.
 === Unreleased
 
 // tag::unreleased[]
+// end::unreleased[]
+
+[#webrtc-changelog-0-1-0]
+=== webcpp 0.1.0
+
+// tag::0.1.0[]
 * Added peer connections and data channels with the W3C's names, in Asio's
 model.
 * Added the native implementation over libdatachannel's C API, with
@@ -30,4 +36,4 @@ exceptions on and off.
 and `+[[nodiscard]]+` on every function that returns a `boost::system::result`.
 * Added the library's page, with its examples, guarantees and differences.
 * Fixed a native crash on destroying a connection with messages still queued.
-// end::unreleased[]
+// end::0.1.0[]
